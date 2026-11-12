@@ -337,3 +337,107 @@ def build_validation_dataset(
     raise ValueError(
         f"Unknown dataset: {dataset_name}"
     )
+
+
+
+
+# ============================================================
+# MILESTONE 5: HELD-OUT TEST DATASETS
+# Keep the training and validation dataset code above unchanged.
+# ============================================================
+
+class NIHTestDataset(Dataset):
+    def __init__(self, model_name):
+        self.dataset = get_nih_dataset()
+        self.transform = get_transform(model_name)
+
+        test_indices_path = Path("test_indices.npy")
+
+        if not test_indices_path.exists():
+            raise FileNotFoundError(
+                f"NIH test indices not found: {test_indices_path}"
+            )
+
+        self.indices = np.load(test_indices_path).astype(int).tolist()
+
+    def __len__(self):
+        return len(self.indices)
+
+    def __getitem__(self, idx):
+        dataset_idx = self.indices[idx]
+        sample = self.dataset[dataset_idx]
+
+        image = sample["image"].convert("RGB")
+        label = float(sample["label"])
+
+        image = self.transform(image)
+
+        return image, torch.tensor(label, dtype=torch.float32)
+
+
+class BBBC041TestDataset(Dataset):
+    def __init__(self, model_name):
+        self.transform = get_transform(model_name)
+
+        self.crop_dir = Path("data/bbbc041_processed/test")
+        metadata_path = Path("data/bbbc041_processed/test_metadata.csv")
+
+        if not metadata_path.exists():
+            raise FileNotFoundError(
+                f"BBBC041 test metadata not found: {metadata_path}"
+            )
+
+        if not self.crop_dir.exists():
+            raise FileNotFoundError(
+                f"BBBC041 test crop folder not found: {self.crop_dir}"
+            )
+
+        self.filenames = []
+        self.label_map = {}
+
+        with open(metadata_path, "r", newline="", encoding="utf-8") as f:
+            reader = csv.DictReader(f)
+
+            for row in reader:
+                filename = row["crop_filename"]
+                label = int(row["label"])
+
+                self.filenames.append(filename)
+                self.label_map[filename] = label
+
+        missing = [
+            filename for filename in self.filenames
+            if not (self.crop_dir / filename).exists()
+        ]
+
+        if missing:
+            raise RuntimeError(
+                f"{len(missing)} BBBC041 test crops are missing."
+            )
+
+    def __len__(self):
+        return len(self.filenames)
+
+    def __getitem__(self, idx):
+        filename = self.filenames[idx]
+        image_path = self.crop_dir / filename
+
+        with Image.open(image_path) as image:
+            image = image.convert("RGB")
+            image = self.transform(image)
+
+        label = float(self.label_map[filename])
+
+        return image, torch.tensor(label, dtype=torch.float32)
+
+
+def build_test_dataset(dataset_name, model_name):
+    """Build the FIXED held-out test dataset."""
+
+    if dataset_name == "nih":
+        return NIHTestDataset(model_name=model_name)
+
+    if dataset_name == "bbbc041":
+        return BBBC041TestDataset(model_name=model_name)
+
+    raise ValueError(f"Unknown dataset: {dataset_name}")
