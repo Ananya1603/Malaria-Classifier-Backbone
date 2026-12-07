@@ -1,0 +1,97 @@
+dataset,fraction,fraction_percent,comparison,seed,rank,model,model_name,balanced_accuracy
+nih,1.0,100.0,seed_42,42,1,dinov2,DINOv2,0.9704281567489116
+nih,1.0,100.0,seed_42,42,2,resnet18,ResNet-18,0.9693396226415094
+nih,1.0,100.0,seed_42,42,3,plasmovision,PlasmoVision,0.9691582002902758
+nih,1.0,100.0,seed_42,42,4,small_cnn,Small CNN,0.6872278664731495
+nih,1.0,100.0,seed_43,43,1,plasmovision,PlasmoVision,0.967343976777939
+nih,1.0,100.0,seed_43,43,2,dinov2,DINOv2,0.9655297532656024
+nih,1.0,100.0,seed_43,43,3,resnet18,ResNet-18,0.9648040638606676
+nih,1.0,100.0,seed_43,43,4,small_cnn,Small CNN,0.8017053701015966
+nih,1.0,100.0,mean_seeds,42_and_43,1,plasmovision,PlasmoVision,0.9682510885341074
+nih,1.0,100.0,mean_seeds,42_and_43,2,dinov2,DINOv2,0.9679789550072571
+nih,1.0,100.0,mean_seeds,42_and_43,3,resnet18,ResNet-18,0.9670718432510885
+nih,1.0,100.0,mean_seeds,42_and_43,4,small_cnn,Small CNN,0.744466618287373
+nih,0.25,25.0,seed_42,42,1,dinov2,DINOv2,0.9687953555878084
+nih,0.25,25.0,seed_42,42,2,resnet18,ResNet-18,0.9680696661828736
+nih,0.25,25.0,seed_42,42,3,plasmovision,PlasmoVision,0.96788824383164
+nih,0.25,25.0,seed_42,42,4,small_cnn,Small CNN,0.885522496371553
+nih,0.25,25.0,seed_43,43,1,dinov2,DINOv2,0.9704281567489116
+nih,0.25,25.0,seed_43,43,2,plasmovision,PlasmoVision,0.9698838896952104
+nih,0.25,25.0,seed_43,43,3,resnet18,ResNet-18,0.9564586357039186
+nih,0.25,25.0,seed_43,43,4,small_cnn,Small CNN,0.737300435413643
+nih,0.25,25.0,mean_seeds,42_and_43,1,dinov2,DINOv2,0.9696117561683599
+nih,0.25,25.0,mean_seeds,42_and_43,2,plasmovision,PlasmoVision,0.9688860667634251
+nih,0.25,25.0,mean_seeds,42_and_43,3,resnet18,ResNet-18,0.9622641509433961
+nih,0.25,25.0,mean_seeds,42_and_43,4,small_cnn,Small CNN,0.8114114658925979
+nih,0.1,10.0,seed_42,42,1,plasmovision,PlasmoVision,0.9713352685050798
+nih,0.1,10.0,seed_42,42,2,resnet18,ResNet-18,0.965711175616836
+nih,0.1,10.0,seed_42,42,3,dinov2,DINOv2,0.9655297532656024
+nih,0.1,10.0,seed_42,42,4,small_cnn,Small CNN,0.8759071117561683
+nih,0.1,10.0,seed_43,43,1,plasmovision,PlasmoVision,0.9660740203193032
+nih,0.1,10.0,seed_43,43,2,dinov2,DINOv2,0.9648040638606676
+nih,0.1,10.0,seed_43,43,3,resnet18,ResNet-18,0.9528301886792452
+nih,0.1,10.0,seed_43,43,4,small_cnn,Small CNN,0.8445210449927432
+nih,0.1,10.0,mean_seeds,42_and_43,1,plasmovision,PlasmoVision,0.9687046444121915
+nih,0.1,10.0,mean_seeds,42_and_43,2,dinov2,DINOv2,0.965166908563135
+nih,0.1,10.0,mean_seeds,42_and_43,3,resnet18,ResNet-18,0.9592706821480406
+nih,0.1,10.0,mean_seeds,42_and_43,4,small_cnn,Small CNN,0.8602140783744557
+nih,0.02,2.0,seed_42,42,1,plasmovision,PlasmoVision,0.9682510885341074
+nih,0.02,2.0,seed_42,42,2,dinov2,DINOv2,0.956821480406386
+nih,0.02,2.0,seed_42,42,3,resnet18,ResNet-18,0.9437590711175616
+nih,0.02,2.0,seed_42,42,4,small_cnn,Small CNN,0.7530841799709724
+nih,0.02,2.0,seed_43,43,1,plasmovision,PlasmoVision,0.967343976777939
+nih,0.02,2.0,seed_43,43,2,dinov2,DINOv2,0.9584542815674892
+nih,0.02,2.0,seed_43,43,3,resnet18,ResNet-18,0.9423076923076924
+nih,0.02,2.0,seed_43,43,4,small_cnn,Small CNN,0.7200653120464441
+nih,0.02,2.0,mean_seeds,42_and_43,1,plasmovision,PlasmoVision,0.9677975326560232
+nih,0.02,2.0,mean_seeds,42_and_43,2,dinov2,DINOv2,0.9576378809869377
+nih,0.02,2.0,mean_seeds,42_and_43,3,resnet18,ResNet-18,0.9430333817126271
+nih,0.02,2.0,mean_seeds,42_and_43,4,small_cnn,Small CNN,0.7365747460087082
+bbbc041,1.0,100.0,seed_42,42,1,dinov2,DINOv2,0.984414362398672
+bbbc041,1.0,100.0,seed_42,42,2,resnet18,ResNet-18,0.9597384598078194
+bbbc041,1.0,100.0,seed_42,42,3,plasmovision,PlasmoVision,0.9256716098811256
+bbbc041,1.0,100.0,seed_42,42,4,small_cnn,Small CNN,0.6116275441934063
+bbbc041,1.0,100.0,seed_43,43,1,resnet18,ResNet-18,0.9906700840953456
+bbbc041,1.0,100.0,seed_43,43,2,dinov2,DINOv2,0.9853411451907916
+bbbc041,1.0,100.0,seed_43,43,3,plasmovision,PlasmoVision,0.8426914861153494
+bbbc041,1.0,100.0,seed_43,43,4,small_cnn,Small CNN,0.5676870268432642
+bbbc041,1.0,100.0,mean_seeds,42_and_43,1,dinov2,DINOv2,0.9848777537947317
+bbbc041,1.0,100.0,mean_seeds,42_and_43,2,resnet18,ResNet-18,0.9752042719515825
+bbbc041,1.0,100.0,mean_seeds,42_and_43,3,plasmovision,PlasmoVision,0.8841815479982376
+bbbc041,1.0,100.0,mean_seeds,42_and_43,4,small_cnn,Small CNN,0.5896572855183353
+bbbc041,0.25,25.0,seed_42,42,1,dinov2,DINOv2,0.9876490282515862
+bbbc041,0.25,25.0,seed_42,42,2,resnet18,ResNet-18,0.9826804979717304
+bbbc041,0.25,25.0,seed_42,42,3,plasmovision,PlasmoVision,0.968338111642771
+bbbc041,0.25,25.0,seed_42,42,4,small_cnn,Small CNN,0.5
+bbbc041,0.25,25.0,seed_43,43,1,resnet18,ResNet-18,0.986657795770932
+bbbc041,0.25,25.0,seed_43,43,2,dinov2,DINOv2,0.9811310329911554
+bbbc041,0.25,25.0,seed_43,43,3,plasmovision,PlasmoVision,0.9711013687323922
+bbbc041,0.25,25.0,seed_43,43,4,small_cnn,Small CNN,0.5533435839620338
+bbbc041,0.25,25.0,mean_seeds,42_and_43,1,resnet18,ResNet-18,0.9846691468713312
+bbbc041,0.25,25.0,mean_seeds,42_and_43,2,dinov2,DINOv2,0.9843900306213709
+bbbc041,0.25,25.0,mean_seeds,42_and_43,3,plasmovision,PlasmoVision,0.9697197401875816
+bbbc041,0.25,25.0,mean_seeds,42_and_43,4,small_cnn,Small CNN,0.5266717919810169
+bbbc041,0.1,10.0,seed_42,42,1,plasmovision,PlasmoVision,0.9857807330856858
+bbbc041,0.1,10.0,seed_42,42,2,dinov2,DINOv2,0.9688703032367167
+bbbc041,0.1,10.0,seed_42,42,3,resnet18,ResNet-18,0.9622562860198868
+bbbc041,0.1,10.0,seed_42,42,4,small_cnn,Small CNN,0.8141911750539308
+bbbc041,0.1,10.0,seed_43,43,1,plasmovision,PlasmoVision,0.9850031106141862
+bbbc041,0.1,10.0,seed_43,43,2,resnet18,ResNet-18,0.964506555906842
+bbbc041,0.1,10.0,seed_43,43,3,dinov2,DINOv2,0.950479332905326
+bbbc041,0.1,10.0,seed_43,43,4,small_cnn,Small CNN,0.6452099959788864
+bbbc041,0.1,10.0,mean_seeds,42_and_43,1,plasmovision,PlasmoVision,0.9853919218499361
+bbbc041,0.1,10.0,mean_seeds,42_and_43,2,resnet18,ResNet-18,0.9633814209633644
+bbbc041,0.1,10.0,mean_seeds,42_and_43,3,dinov2,DINOv2,0.9596748180710214
+bbbc041,0.1,10.0,mean_seeds,42_and_43,4,small_cnn,Small CNN,0.7297005855164086
+bbbc041,0.02,2.0,seed_42,42,1,resnet18,ResNet-18,0.9724622080575164
+bbbc041,0.02,2.0,seed_42,42,2,plasmovision,PlasmoVision,0.953892618242183
+bbbc041,0.02,2.0,seed_42,42,3,dinov2,DINOv2,0.9060005953982798
+bbbc041,0.02,2.0,seed_42,42,4,small_cnn,Small CNN,0.5289935966717361
+bbbc041,0.02,2.0,seed_43,43,1,resnet18,ResNet-18,0.9817571334369584
+bbbc041,0.02,2.0,seed_43,43,2,plasmovision,PlasmoVision,0.9546363067407412
+bbbc041,0.02,2.0,seed_43,43,3,dinov2,DINOv2,0.9531376184193108
+bbbc041,0.02,2.0,seed_43,43,4,small_cnn,Small CNN,0.7022053353403683
+bbbc041,0.02,2.0,mean_seeds,42_and_43,1,resnet18,ResNet-18,0.9771096707472373
+bbbc041,0.02,2.0,mean_seeds,42_and_43,2,plasmovision,PlasmoVision,0.954264462491462
+bbbc041,0.02,2.0,mean_seeds,42_and_43,3,dinov2,DINOv2,0.9295691069087952
+bbbc041,0.02,2.0,mean_seeds,42_and_43,4,small_cnn,Small CNN,0.6155994660060522
