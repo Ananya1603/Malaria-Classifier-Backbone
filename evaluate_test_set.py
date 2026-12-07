@@ -292,6 +292,13 @@ def evaluate_model(model, model_name, dataset_name):
                 probabilities > 0.5
             ).int()
 
+            # PlasmoVision training convention:
+            # 1 = malaria-positive, 0 = malaria-negative.
+            # Convert to canonical dataset labels:
+            # 0 = infected, 1 = uninfected.
+            if model_name == "plasmovision":
+                predictions = 1 - predictions
+
             all_predictions.extend(
                 predictions.cpu().numpy().reshape(-1).tolist()
             )
